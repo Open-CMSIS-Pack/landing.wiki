@@ -1,5 +1,4 @@
-# Meeting Notes for Open-CMSIS-Pack Technical Project Meeting
-## 2025
+# Open-CMSIS-Pack Technical Project Meetings 
 | Date       | Notes (pdf) | Slides (pdf) | Recording (mp4) |
 | :-----     | :---- | :----- | :-------- |
 | 2025-01-14 | [notes](https://armkeil.blob.core.windows.net/developer/Files/Open-CMSIS-Pack/2025/25wk03_Open-CMSIS-Pack_Meeting_Notes.pdf) | [slides](https://armkeil.blob.core.windows.net/developer/Files/Open-CMSIS-Pack/2025/25wk03_Open-CMSIS-Pack_TM.pdf) | [recording](https://armkeil.blob.core.windows.net/developer/Files/Open-CMSIS-Pack/2025/25wk03_Open-CMSIS-Pack_TPM_GMT20250114.mp4) |
