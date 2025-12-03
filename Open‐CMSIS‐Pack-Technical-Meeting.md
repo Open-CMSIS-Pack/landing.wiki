@@ -36,7 +36,7 @@ Zoom Meeting: [https://armltd.zoom.us/j/99024608973?pwd=7CqrLIX8mmHkR1EFyXLbeTwy
 | 2025-10-21 | [notes](https://armkeil.blob.core.windows.net/developer/Files/Open-CMSIS-Pack/2025/25wk43_Open-CMSIS-Pack_Meeting_Notes.pdf) | [slides](https://armkeil.blob.core.windows.net/developer/Files/Open-CMSIS-Pack/2025/25wk43_Open-CMSIS-Pack_TM.pdf) | [recording](https://armkeil.blob.core.windows.net/developer/Files/Open-CMSIS-Pack/2025/25wk43_Open-CMSIS-Pack_TPM_GMT20251021.mp4) |
 | 2025-11-04 | [notes](https://armkeil.blob.core.windows.net/developer/Files/Open-CMSIS-Pack/2025/25wk45_Open-CMSIS-Pack_Meeting_Notes.pdf) | [slides](https://armkeil.blob.core.windows.net/developer/Files/Open-CMSIS-Pack/2025/25wk45_Open-CMSIS-Pack_TM.pdf) | [recording](https://armkeil.blob.core.windows.net/developer/Files/Open-CMSIS-Pack/2025/25wk45_Open-CMSIS-Pack_TPM_GMT20251104.mp4) |
 | 2025-11-18 | [notes](https://armkeil.blob.core.windows.net/developer/Files/Open-CMSIS-Pack/2025/25wk47_Open-CMSIS-Pack_Meeting_Notes.pdf) | [slides](https://armkeil.blob.core.windows.net/developer/Files/Open-CMSIS-Pack/2025/25wk47_Open-CMSIS-Pack_TM.pdf) | [recording](https://armkeil.blob.core.windows.net/developer/Files/Open-CMSIS-Pack/2025/25wk47_Open-CMSIS-Pack_TPM_GMT20251118.mp4) |
-| 2025-12-02 |
+| 2025-12-02 | [notes](https://armkeil.blob.core.windows.net/developer/Files/Open-CMSIS-Pack/2025/25wk49_Open-CMSIS-Pack_Meeting_Notes.pdf) | [slides](https://armkeil.blob.core.windows.net/developer/Files/Open-CMSIS-Pack/2025/25wk49_Open-CMSIS-Pack_TM.pdf) | [recording](https://armkeil.blob.core.windows.net/developer/Files/Open-CMSIS-Pack/2025/25wk49_Open-CMSIS-Pack_TPM_GMT20251202.mp4) |
 | 2025-12-16 |
 
 
