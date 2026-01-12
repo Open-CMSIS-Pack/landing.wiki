@@ -4,11 +4,15 @@ Tuesdays 16:00 - 17:00 CET
 
 | Date      | Time  | Topics |
 | :-------- | :---- | :----- |
-| 2025-12-16 | 16:00 CET |   |
 | 2026-01-13 | 16:00 CET |   |
 | 2025-01-27 | 16:00 CET |   |
 
 Zoom Meeting: [https://armltd.zoom.us/j/99024608973?pwd=7CqrLIX8mmHkR1EFyXLbeTwyApNw9k.1&from=addon](https://www.google.com/url?q=https%3A%2F%2Farmltd.zoom.us%2Fj%2F99024608973%3Fpwd%3D7CqrLIX8mmHkR1EFyXLbeTwyApNw9k.1%26from%3Daddon&sa=D&source=calendar&ust=1758373080000000&usg=AOvVaw29Ve_VEJFvkePsIrlXvd-4)
+
+# Open-CMSIS-Pack Technical Project Meetings 2026
+| Date       | Notes (pdf) | Slides (pdf) | Recording (mp4) |
+| :-----     | :---- | :----- | :-------- |
+| 2026-01-13 | | | |
 
 # Open-CMSIS-Pack Technical Project Meetings 2025
 | Date       | Notes (pdf) | Slides (pdf) | Recording (mp4) |
