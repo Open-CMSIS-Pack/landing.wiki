@@ -1,5 +1,8 @@
 # [Meetings](https://github.com/Open-CMSIS-Pack/landing/wiki/Open%E2%80%90CMSIS%E2%80%90Pack-Technical-Meetings)
-## [2025](https://github.com/Open-CMSIS-Pack/landing/wiki/Open%E2%80%90CMSIS%E2%80%90Pack-Technical-Meetings#open-cmsis-pack-technical-project-meetings-2025)
+
 ## 2026
+
 ### [2026-01-13](https://github.com/Open-CMSIS-Pack/landing/wiki/Meeting-2026%E2%80%9001%E2%80%9013)
 ### [2026-01-27](https://github.com/Open-CMSIS-Pack/landing/wiki/Meeting-2026%E2%80%9001%E2%80%9027)
+
+## [2025](https://github.com/Open-CMSIS-Pack/landing/wiki/Open%E2%80%90CMSIS%E2%80%90Pack-Technical-Meetings#open-cmsis-pack-technical-project-meetings-2025)
