@@ -10,7 +10,8 @@ Every other week Tuesdays 16:00 - 17:00 CET
 | 2026-05-05 | 16:00 CET |   |
 | ... | | |
 
-Zoom Meeting: [https://armltd.zoom.us/j/99024608973?pwd=7CqrLIX8mmHkR1EFyXLbeTwyApNw9k.1&from=addon](https://www.google.com/url?q=https%3A%2F%2Farmltd.zoom.us%2Fj%2F99024608973%3Fpwd%3D7CqrLIX8mmHkR1EFyXLbeTwyApNw9k.1%26from%3Daddon&sa=D&source=calendar&ust=1758373080000000&usg=AOvVaw29Ve_VEJFvkePsIrlXvd-4)
+Join Zoom Meeting
+https://armltd.zoom.us/j/99077435534?pwd=1UutwknUtAJ9JEasdVF3zlMdGtz5PS.1
 
 # Open-CMSIS-Pack Technical Project Meetings 2026
 Select date from side bar
