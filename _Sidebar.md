@@ -2,6 +2,7 @@
 
 ## 2026
 
+### [2026-05-05](https://github.com/Open-CMSIS-Pack/landing/wiki/Meeting-2026%E2%80%9005%E2%80%9005)
 ### [2026-04-21](https://github.com/Open-CMSIS-Pack/landing/wiki/Meeting-2026%E2%80%9004%E2%80%9021)
 ### [2026‐04‐07](https://github.com/Open-CMSIS-Pack/landing/wiki/Meeting-2026%E2%80%9004%E2%80%9007)
 ### [2026-03-24](https://github.com/Open-CMSIS-Pack/landing/wiki/Meeting-2026%E2%80%9003%E2%80%9024)
