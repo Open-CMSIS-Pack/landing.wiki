@@ -4,10 +4,9 @@ Every other week Tuesdays 16:00 - 17:00 CET
 
 | Date      | Time  | Topics |
 | :-------- | :---- | :----- |
-| 2026-04-21 | 16:00 CET |   |
-| 2026-05-05 | 16:00 CET | CMSIS Debugger and Trace Architecture  |
-| 2026-05-19 | 16:00 CET |   |
+| 2026-05-19 | 16:00 CET | demo snapshot of trace server and Trace View VSCode extension |
 | 2026-06-02 | 16:00 CET |   |
+| 2026-06-16 | 16:00 CET |   |
 | ... | | |
 
 Join Zoom Meeting
