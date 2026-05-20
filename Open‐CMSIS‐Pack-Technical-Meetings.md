@@ -4,7 +4,6 @@ Every other week Tuesdays 16:00 - 17:00 CET
 
 | Date      | Time  | Topics |
 | :-------- | :---- | :----- |
-| 2026-05-19 | 16:00 CET | demo snapshot of trace server and Trace View VSCode extension |
 | 2026-06-02 | 16:00 CET |   |
 | 2026-06-16 | 16:00 CET |   |
 | 2026-06-30 | 16:00 CET |   |
