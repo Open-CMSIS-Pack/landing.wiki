@@ -4,7 +4,6 @@ Every other week Tuesdays 16:00 - 17:00 CET
 
 | Date      | Time  | Topics |
 | :-------- | :---- | :----- |
-| 2026-07-14 | 16:00 CET |   |
 | 2026-07-28 | 16:00 CET |   |
 | Summer Break | | |
 | 2026-09-22 | 16:00 CET |   |
