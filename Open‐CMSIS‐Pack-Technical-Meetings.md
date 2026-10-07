@@ -4,8 +4,9 @@ Every other week Tuesdays 16:00 - 17:00 CET
 
 | Date      | Time  | Topics |
 | :-------- | :---- | :----- |
-| 2026-10-06 | 16:00 CET | Trace  |
-| 2026-10-20 | 16:00 CET |   |
+| 2026-10-20 | 16:00 CET | Information management for AI agents |
+| 2026-11-03 | 16:00 CET |  |
+| 2026-11-17 | 16:00 CET |  |
 | ... | | |
 
 Join Zoom Meeting
