@@ -4,9 +4,9 @@ Every other week Tuesdays 16:00 - 17:00 CET
 
 | Date      | Time  | Topics |
 | :-------- | :---- | :----- |
-| 2026-11-03 | 16:00 CET |  |
 | 2026-11-17 | 16:00 CET |  |
 | 2026-12-01 | 16:00 CET |  |
+| 2026-12-15 | 16:00 CET |  |
 | ... | | |
 
 Join Zoom Meeting
