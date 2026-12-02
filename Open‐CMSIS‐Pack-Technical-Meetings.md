@@ -4,7 +4,6 @@ Every other week Tuesdays 16:00 - 17:00 CET
 
 | Date      | Time  | Topics |
 | :-------- | :---- | :----- |
-| 2026-12-01 | 16:00 CET |  |
 | Holiday Season Break |  |  |
 | 2027-01-26 | 16:00 CET |  |
 | 2027-02-09 | 16:00 CET |  |
